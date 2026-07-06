@@ -63,9 +63,6 @@ class FuelOptimizer:
                 max_miles=self.SEARCH_RADIUS,
             )
 
-            print(type(station))
-            print(station)
-
             if station is None:
                 continue
 
